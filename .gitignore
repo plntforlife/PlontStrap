@@ -1,0 +1,14 @@
+# Installers and builds go in GitHub Releases, never in Git
+*.exe
+*.msi
+*.zip
+*.7z
+dist/
+bin/
+obj/
+.vs/
+*.user
+
+# OS
+Thumbs.db
+.DS_Store
